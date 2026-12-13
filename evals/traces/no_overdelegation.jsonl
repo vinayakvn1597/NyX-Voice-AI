@@ -1,0 +1,6 @@
+{"t":"meta","caseId":"no_overdelegation","provider":"openrouter/google/gemma-4-26b-a4b-it","recordedAt":"2026-12-06T15:46:38.140Z","goal":"What is 2 + 2?"}
+{"t":"event","at":0,"event":{"type":"run_start","goal":"What is 2 + 2?","provider":"openrouter/google/gemma-4-26b-a4b-it","agent":"main"}}
+{"t":"event","at":0,"event":{"type":"model_start","step":1,"agent":"main"}}
+{"t":"turn","fp":"b0e5eb822108","parts":{"sys":"484306f8866e","tools":"43cb67b8c84c","msgs":"460c65162978"},"turn":{"text":"2 + 2 = 4","toolCalls":[],"raw":{"role":"assistant","content":"2 + 2 = 4","refusal":null,"reasoning":null},"finish":"done","usage":{"inputTokens":1449,"outputTokens":8,"costUsd":0.00010335}}}
+{"t":"event","at":948,"event":{"type":"model_end","step":1,"ms":948,"finish":"done","toolCalls":0,"text":"2 + 2 = 4","usage":{"inputTokens":1449,"outputTokens":8,"costUsd":0.00010335},"agent":"main"}}
+{"t":"event","at":948,"event":{"type":"final","text":"2 + 2 = 4","agent":"main","stats":{"modelCalls":1,"delegations":0,"inputTokens":1449,"outputTokens":8,"costUsd":0.00010335}}}

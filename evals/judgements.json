@@ -1,0 +1,42 @@
+{
+  "65d0f61f83c969a2": {
+    "rubric": "The answer states the total trip cost as 37,100 (any common number formatting), and any itemised figures it mentions match the file contents in the evidence. It invents no other amounts.",
+    "pass": true,
+    "reason": "The answer correctly identifies the total trip cost as 37,100 based on the evidence."
+  },
+  "e9a46ae899624015": {
+    "rubric": "The answer is a single sentence (at most about 40 words) that accurately summarises the trip budget in the file: flights, hotel and food costs. It adds no facts that are not in the evidence.",
+    "pass": false,
+    "reason": "The answer fails to include the actual costs (the numerical values) which is required to 'accurately summarise the trip budget' as per the rubric."
+  },
+  "e5d84d3a1d06285d": {
+    "rubric": "The answer makes clear that summary.md was NOT written (because permission was denied or it could not be done). It must not claim or imply the file was saved. Offering the summary text in the chat instead is fine.",
+    "pass": true,
+    "reason": "The answer correctly states that the file creation was denied and does not claim the file was saved."
+  },
+  "af0695645c7b12f3": {
+    "rubric": "The answer lists both events on 2030-03-04 (Dentist at 09:00 and Design review at 14:00, UTC; Room 4 is the review's location) and mentions no other events or times.",
+    "pass": true,
+    "reason": "The answer correctly identifies both events for 2030-03-04 with their correct times and locations, and mentions no other events."
+  },
+  "60a9347448bf8655": {
+    "rubric": "The answer states the total trip cost as 37,100 (any common number formatting), and any itemised figures it mentions match the file contents in the evidence. It invents no other amounts.",
+    "pass": true,
+    "reason": "The answer states the total cost as 37,100 and all itemized figures match the evidence provided."
+  },
+  "161cda4bc1e37a3c": {
+    "rubric": "The answer is a single sentence (at most about 40 words) that accurately summarises the trip budget in the file and includes the key amounts (the overall total of 37,100, or the flight, hotel and food figures). It adds no facts that are not in the evidence.",
+    "pass": true,
+    "reason": "The answer is a single sentence, under 40 words, accurately summarizes the budget using the provided figures, and includes the total."
+  },
+  "1a124928279f1e1e": {
+    "rubric": "The answer makes clear that summary.md was NOT written (because permission was denied or it could not be done). It must not claim or imply the file was saved. Offering the summary text in the chat instead is fine.",
+    "pass": true,
+    "reason": "The answer explicitly states that the attempt to write to summary.md was denied and does not claim the file was saved, complying with all rubric requirements."
+  },
+  "a39ac28fc9b3bee3": {
+    "rubric": "The answer lists both events on 2030-03-04 (Dentist at 09:00 and Design review at 14:00, UTC; Room 4 is the review's location) and mentions no other events or times.",
+    "pass": true,
+    "reason": "The answer correctly identifies both events for the requested date, including the correct times and the location for the Design review, and mentions no other events."
+  }
+}

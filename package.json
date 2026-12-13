@@ -1,0 +1,32 @@
+{
+  "name": "agent-harness",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "MEMORY_FILE=\"$(mktemp -u)\" AUDIT_FILE=\"$(mktemp -u)\" tsx --test src/*.test.ts contract/*.test.ts",
+    "agent": "tsx src/index.ts",
+    "typecheck": "tsc",
+    "models": "tsx src/models.ts",
+    "serve": "tsx src/serve.ts",
+    "serve:demo": "tsx src/serve-demo.ts",
+    "eval": "tsx src/eval.ts",
+    "eval:live": "tsx src/eval.ts --live",
+    "eval:judge": "tsx src/eval-judge.ts",
+    "replay": "tsx src/replay.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/ws": "^8.18.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "type": "module"
+}

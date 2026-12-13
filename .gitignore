@@ -1,0 +1,7 @@
+.env
+node_modules
+memory/
+logs/
+evals/traces/*.failed.jsonl
+evals/traces/*.recording.jsonl
+evals/last-report.json

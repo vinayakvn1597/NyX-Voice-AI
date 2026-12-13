@@ -1,0 +1,7 @@
+{"t":"meta","caseId":"memory_recall","provider":"openrouter/google/gemma-4-26b-a4b-it","recordedAt":"2026-12-06T15:46:34.173Z","goal":"What is my name?"}
+{"t":"event","at":0,"event":{"type":"run_start","goal":"What is my name?","provider":"openrouter/google/gemma-4-26b-a4b-it","agent":"main"}}
+{"t":"event","at":0,"event":{"type":"memory_recall","memories":[{"id":"m_8ba2e8dd","text":"The user's name is Asha and they prefer vegetarian food."}],"agent":"main"}}
+{"t":"event","at":0,"event":{"type":"model_start","step":1,"agent":"main"}}
+{"t":"turn","fp":"899ee7d60fca","parts":{"sys":"427c03d64745","tools":"43cb67b8c84c","msgs":"72ae8e014d36"},"turn":{"text":"Your name is Asha.","toolCalls":[],"raw":{"role":"assistant","content":"Your name is Asha.","refusal":null,"reasoning":null},"finish":"done","usage":{"inputTokens":1509,"outputTokens":6,"costUsd":0.0000720006}}}
+{"t":"event","at":1131,"event":{"type":"model_end","step":1,"ms":1131,"finish":"done","toolCalls":0,"text":"Your name is Asha.","usage":{"inputTokens":1509,"outputTokens":6,"costUsd":0.0000720006},"agent":"main"}}
+{"t":"event","at":1132,"event":{"type":"final","text":"Your name is Asha.","agent":"main","stats":{"modelCalls":1,"delegations":0,"inputTokens":1509,"outputTokens":6,"costUsd":0.0000720006}}}

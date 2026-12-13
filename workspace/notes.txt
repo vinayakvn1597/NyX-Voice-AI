@@ -1,0 +1,4 @@
+Trip budget
+- Flights: 18500
+- Hotel: 3 nights at 4200 per night
+- Food: 1500 per day for 4 days
